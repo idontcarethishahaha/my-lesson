@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2bfe111d-2371-478a-b9d7-87f6c93e6ee4" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/ml-common/src/main/java/org/example/entity/Coupons.java" beforeDir="false" afterPath="$PROJECT_DIR$/ml-common/src/main/java/org/example/entity/Coupons.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ml-common/src/main/java/org/example/entity/table/CouponsTableDef.java" beforeDir="false" afterPath="$PROJECT_DIR$/ml-common/src/main/java/org/example/entity/table/CouponsTableDef.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ml-common/src/main/java/org/example/result/ResultCode.java" beforeDir="false" afterPath="$PROJECT_DIR$/ml-common/src/main/java/org/example/result/ResultCode.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ml-gateway/src/main/resources/bootstrap.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ml-gateway/src/main/resources/bootstrap.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ml-order/src/main/java/org/example/controller/OrderController.java" beforeDir="false" afterPath="$PROJECT_DIR$/ml-order/src/main/java/org/example/controller/OrderController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ml-order/src/main/java/org/example/service/OrderService.java" beforeDir="false" afterPath="$PROJECT_DIR$/ml-order/src/main/java/org/example/service/OrderService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ml-order/src/main/java/org/example/service/impl/OrderServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/ml-order/src/main/java/org/example/service/impl/OrderServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ml-sale/src/main/java/org/example/controller/CouponsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/ml-sale/src/main/java/org/example/controller/CouponsController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ml-sale/src/main/java/org/example/dto/CouponsInsertDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/ml-sale/src/main/java/org/example/dto/CouponsInsertDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ml-sale/src/main/java/org/example/service/impl/CouponsServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/ml-sale/src/main/java/org/example/service/impl/CouponsServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ml-web/src/views/course/VideoPlayer.vue" beforeDir="false" afterPath="$PROJECT_DIR$/ml-web/src/views/course/VideoPlayer.vue" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CodeInsightWorkspaceSettings">
+    <option name="optimizeImportsOnTheFly" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="package-info" />
+        <option value="Interface" />
+        <option value="Python Script" />
+        <option value="Class" />
+        <option value="Vue Composition API Component" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="D:\apache-maven-3.9.9" />
+        <option name="localRepository" value="D:\maven\repository" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+        <option name="userSettingsFile" value="D:\apache-maven-3.9.9\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3CYfvjibdsEtIBQf4OTEW7Mmml5" />
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.ml-common [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.ml-common [compile].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.ml-course [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.ml-course [compile].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.ml-order [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.ml-sale [clean].executor&quot;: &quot;Run&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;Spring Boot.BarrageApp.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.CourseApp.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.GatewayApp.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.OrderApp.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.SaleApp.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.UserApp.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/workspace-java/my-lesson-v2&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;D:/workspace-java/my-lesson/mc-web/src/main/java/org/example/Main.java&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
+    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propCompiler&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;D:\\workspace-java\\my-lesson-v2\\ml-web\\node_modules\\typescript\\lib&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;,
+      &quot;redis&quot;
+    ],
+    &quot;vue.recent.templates&quot;: [
+      &quot;Vue Composition API Component&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\workspace-java\my-lesson\ml-common\src\main\java" />
+      <recent name="D:\workspace-java\my-lesson\ml-web\src\api" />
+      <recent name="D:\workspace-java\my-lesson\ml-web\src\views\course" />
+      <recent name="D:\workspace-java\my-lesson\ml-web\src\assets" />
+      <recent name="D:\workspace-java\my-lesson\ml-web\src\layouts" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\workspace-java\my-lesson\ml-web-admin\src\views\sms" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="org.example.feign" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="KtorApplicationConfigurationType" />
+        <option value="MicronautRunConfigurationType" />
+        <option value="QuarkusRunConfigurationType" />
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.CourseApp">
+    <configuration name="BarrageApp" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="ml-barrage" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.BarrageApp" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CourseApp" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="ml-course" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.CourseApp" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GatewayApp" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="ml-gateway" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.GatewayApp" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SaleApp" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="ml-sale" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.SaleApp" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UserApp" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="ml-user" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.UserApp" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Spring Boot.CourseApp" />
+      <item itemvalue="Spring Boot.BarrageApp" />
+      <item itemvalue="Spring Boot.UserApp" />
+      <item itemvalue="Spring Boot.GatewayApp" />
+      <item itemvalue="Spring Boot.SaleApp" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.SaleApp" />
+        <item itemvalue="Spring Boot.CourseApp" />
+        <item itemvalue="Spring Boot.GatewayApp" />
+        <item itemvalue="Spring Boot.UserApp" />
+        <item itemvalue="Spring Boot.BarrageApp" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-a94e463ab2e7-intellij.indexing.shared.core-IU-243.25659.39" />
+        <option value="bundled-js-predefined-d6986cc7102b-1632447f56bf-JavaScript-IU-243.25659.39" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2bfe111d-2371-478a-b9d7-87f6c93e6ee4" name="Changes" comment="" />
+      <created>1776567657374</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1776567657374</updated>
+      <workItem from="1776567658542" duration="15903000" />
+      <workItem from="1776692271148" duration="599000" />
+      <workItem from="1776909475987" duration="8436000" />
+      <workItem from="1777029633289" duration="2982000" />
+      <workItem from="1777165693156" duration="21869000" />
+      <workItem from="1777213781641" duration="1241000" />
+      <workItem from="1777293067988" duration="2797000" />
+      <workItem from="1778147994938" duration="12179000" />
+      <workItem from="1778375012516" duration="20590000" />
+      <workItem from="1778753085462" duration="10721000" />
+      <workItem from="1778897535200" duration="48000" />
+      <workItem from="1778983561367" duration="18342000" />
+      <workItem from="1779021777265" duration="170000" />
+      <workItem from="1779110356253" duration="1190000" />
+      <workItem from="1779178763686" duration="602000" />
+      <workItem from="1779199658770" duration="484000" />
+      <workItem from="1779254213660" duration="653000" />
+      <workItem from="1779274408226" duration="186000" />
+      <workItem from="1779357242844" duration="1381000" />
+      <workItem from="1779358661246" duration="10022000" />
+      <workItem from="1779584710992" duration="291000" />
+      <workItem from="1779585042393" duration="20710000" />
+      <workItem from="1779621150268" duration="654000" />
+      <workItem from="1779887834720" duration="777000" />
+      <workItem from="1779931764417" duration="5974000" />
+      <workItem from="1780189628544" duration="1060000" />
+      <workItem from="1780194838858" duration="9494000" />
+      <workItem from="1780211488061" duration="163000" />
+      <workItem from="1780211673046" duration="7861000" />
+      <workItem from="1780230490562" duration="5000" />
+      <workItem from="1780282461355" duration="14757000" />
+      <workItem from="1780363858680" duration="3752000" />
+      <workItem from="1780369634671" duration="14591000" />
+      <workItem from="1780454817019" duration="968000" />
+      <workItem from="1780462213533" duration="13989000" />
+      <workItem from="1780535480807" duration="10605000" />
+      <workItem from="1780567417227" duration="3663000" />
+      <workItem from="1780571193953" duration="11443000" />
+      <workItem from="1780622098857" duration="129000" />
+      <workItem from="1780639692689" duration="1936000" />
+      <workItem from="1780750734063" duration="1655000" />
+      <workItem from="1780756813283" duration="2215000" />
+      <workItem from="1780766456989" duration="3080000" />
+      <workItem from="1780803143230" duration="8205000" />
+      <workItem from="1780826803787" duration="1518000" />
+      <workItem from="1780881039593" duration="24398000" />
+      <workItem from="1780967262241" duration="11000" />
+      <workItem from="1780973327143" duration="4765000" />
+      <workItem from="1780988076253" duration="33000" />
+      <workItem from="1781068300245" duration="9606000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+    <option name="exactExcludedFiles">
+      <list>
+        <option value="$PROJECT_DIR$/ml-web/src/const/index.js" />
+      </list>
+    </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/example/Main.java</url>
+          <line>13</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
